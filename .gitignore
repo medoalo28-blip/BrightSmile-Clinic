@@ -1,0 +1,7 @@
+external_builds/
+# Force Ignore Large Files
+ClinicApp.exe
+app.asar
+/electron-release/
+/dist/
+node_modules/
